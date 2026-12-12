@@ -1,7 +1,7 @@
 {
     "require": {
         "php": ">=7.2",
-        "nesbot/carbon": "^2.32",
+        "nesbot/carbon": "^3.15",
         "league/uri": "^6.2"
     }
 }
